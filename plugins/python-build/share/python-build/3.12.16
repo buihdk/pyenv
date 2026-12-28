@@ -9,3 +9,4 @@ if has_tar_xz_support; then
 else
     install_package "Python-3.12.16" "https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tgz#710c3e75dac8b2f258d9cd0f76e5c4c2e9175fac9e249c98901552f7cf33b7dd" standard verify_py312 copy_python_gdb ensurepip
 fi
+
